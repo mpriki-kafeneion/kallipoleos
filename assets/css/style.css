@@ -49,7 +49,7 @@
    */
 
   /* font-family */
-  --fontFamily-forum: 'Forum', cursive;
+  --fontFamily-forum: 'Forum', 'DM Sans', 'Noto Sans', sans-serif;
   --fontFamily-dm_sans: 'DM Sans', sans-serif;
 
   /* font-size */
